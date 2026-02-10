@@ -3,8 +3,13 @@
 .env
 .env.backup
 .env.production
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 .phpactor.json
 .phpunit.result.cache
+/dist
 /.fleet
 /.idea
 /.nova
